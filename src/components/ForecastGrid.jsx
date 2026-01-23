@@ -12,11 +12,9 @@ function ForecastGrid({ items }) {
             <p className="text-xs text-slate-300">{item.condition}</p>
           </div>
           <div className="flex items-center gap-3">
-            <img
-              alt={item.condition}
-              className="h-10 w-10"
-              src={item.icon}
-            />
+            <span className="text-2xl" aria-hidden="true">
+              {item.icon}
+            </span>
             <div className="text-right text-sm text-slate-200">
               <p>
                 <span className="text-white">{item.tempMax}</span> /{' '}

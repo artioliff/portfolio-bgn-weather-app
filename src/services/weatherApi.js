@@ -2,34 +2,34 @@
 const GEO_BASE_URL = 'https://geocoding-api.open-meteo.com/v1/search'
 const WEATHER_BASE_URL = 'https://api.open-meteo.com/v1/forecast'
 const WEATHER_CODES = {
-  0: { label: 'Céu limpo', icon: 'https://open-meteo.com/images/weather-icons/clear-day.svg' },
-  1: { label: 'Principalmente limpo', icon: 'https://open-meteo.com/images/weather-icons/partly-cloudy-day.svg' },
-  2: { label: 'Parcialmente nublado', icon: 'https://open-meteo.com/images/weather-icons/partly-cloudy-day.svg' },
-  3: { label: 'Nublado', icon: 'https://open-meteo.com/images/weather-icons/overcast.svg' },
-  45: { label: 'Neblina', icon: 'https://open-meteo.com/images/weather-icons/fog.svg' },
-  48: { label: 'Neblina gelada', icon: 'https://open-meteo.com/images/weather-icons/fog.svg' },
-  51: { label: 'Chuvisco leve', icon: 'https://open-meteo.com/images/weather-icons/drizzle.svg' },
-  53: { label: 'Chuvisco moderado', icon: 'https://open-meteo.com/images/weather-icons/drizzle.svg' },
-  55: { label: 'Chuvisco intenso', icon: 'https://open-meteo.com/images/weather-icons/drizzle.svg' },
-  61: { label: 'Chuva leve', icon: 'https://open-meteo.com/images/weather-icons/rain.svg' },
-  63: { label: 'Chuva moderada', icon: 'https://open-meteo.com/images/weather-icons/rain.svg' },
-  65: { label: 'Chuva intensa', icon: 'https://open-meteo.com/images/weather-icons/rain.svg' },
-  71: { label: 'Neve leve', icon: 'https://open-meteo.com/images/weather-icons/snow.svg' },
-  73: { label: 'Neve moderada', icon: 'https://open-meteo.com/images/weather-icons/snow.svg' },
-  75: { label: 'Neve intensa', icon: 'https://open-meteo.com/images/weather-icons/snow.svg' },
-  80: { label: 'Pancadas leves', icon: 'https://open-meteo.com/images/weather-icons/rain.svg' },
-  81: { label: 'Pancadas moderadas', icon: 'https://open-meteo.com/images/weather-icons/rain.svg' },
-  82: { label: 'Pancadas fortes', icon: 'https://open-meteo.com/images/weather-icons/rain.svg' },
-  95: { label: 'Trovoada', icon: 'https://open-meteo.com/images/weather-icons/thunderstorm.svg' },
-  96: { label: 'Trovoada com granizo', icon: 'https://open-meteo.com/images/weather-icons/thunderstorm.svg' },
-  99: { label: 'Trovoada forte', icon: 'https://open-meteo.com/images/weather-icons/thunderstorm.svg' },
+  0: { label: 'Céu limpo', icon: '☀️' },
+  1: { label: 'Principalmente limpo', icon: '🌤️' },
+  2: { label: 'Parcialmente nublado', icon: '⛅' },
+  3: { label: 'Nublado', icon: '☁️' },
+  45: { label: 'Neblina', icon: '🌫️' },
+  48: { label: 'Neblina gelada', icon: '🌫️' },
+  51: { label: 'Chuvisco leve', icon: '🌦️' },
+  53: { label: 'Chuvisco moderado', icon: '🌦️' },
+  55: { label: 'Chuvisco intenso', icon: '🌧️' },
+  61: { label: 'Chuva leve', icon: '🌧️' },
+  63: { label: 'Chuva moderada', icon: '🌧️' },
+  65: { label: 'Chuva intensa', icon: '🌧️' },
+  71: { label: 'Neve leve', icon: '🌨️' },
+  73: { label: 'Neve moderada', icon: '🌨️' },
+  75: { label: 'Neve intensa', icon: '❄️' },
+  80: { label: 'Pancadas leves', icon: '🌦️' },
+  81: { label: 'Pancadas moderadas', icon: '🌧️' },
+  82: { label: 'Pancadas fortes', icon: '🌧️' },
+  95: { label: 'Trovoada', icon: '⛈️' },
+  96: { label: 'Trovoada com granizo', icon: '⛈️' },
+  99: { label: 'Trovoada forte', icon: '⛈️' },
 }
 
 // Converte códigos de clima em rótulo + ícone.
 function mapWeatherCode(code) {
   return WEATHER_CODES[code] ?? {
     label: 'Condição desconhecida',
-    icon: 'https://open-meteo.com/images/weather-icons/overcast.svg',
+    icon: '☁️',
   }
 }
 

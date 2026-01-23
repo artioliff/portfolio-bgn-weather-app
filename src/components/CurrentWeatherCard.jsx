@@ -15,11 +15,9 @@ function CurrentWeatherCard({ city, summary }) {
             <p className="mt-2 text-sm text-slate-300">{summary.condition}</p>
           </div>
           <div className="text-right">
-            <img
-              alt={summary.condition}
-              className="h-12 w-12"
-              src={summary.icon}
-            />
+            <span className="text-4xl" aria-hidden="true">
+              {summary.icon}
+            </span>
           </div>
         </div>
 
