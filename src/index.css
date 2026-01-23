@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: "DM Sans", system-ui, sans-serif;
+  background: radial-gradient(900px 520px at 12% 8%, rgba(59, 130, 246, 0.2), transparent 60%),
+    radial-gradient(900px 520px at 88% 10%, rgba(16, 185, 129, 0.18), transparent 60%),
+    linear-gradient(150deg, #0b1120 0%, #111827 52%, #0f172a 100%);
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Fonte de destaque para títulos (usada na classe .font-display). */
+.font-display {
+  font-family: "Fraunces", "DM Sans", serif;
+}
